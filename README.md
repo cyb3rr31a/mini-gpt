@@ -7,7 +7,7 @@
 
 A complete, end-to-end Large Language Model project built entirely from scratch. 
 
-Most AI tutorials stop once the model is trained. This project bridges the gap between **AI Theory** and **Systems Engineering** by implementing the core infrastructure used by production systems like vLLM and HuggingFace TGI. 
+This project bridges the gap between **AI Theory** and **Systems Engineering** by implementing the core infrastructure used by production systems like vLLM and HuggingFace TGI. 
 
 It features a custom decoder-only transformer trained on Tiny Shakespeare, a manually implemented **KV-Cache** for $O(1)$ inference latency and an asynchronous **Dynamic Batching** API server to maximize GPU throughput.
 
@@ -109,6 +109,7 @@ mini-gpt-server/
 
 ## 📑 Resources
 *Neural Networks: Zero to Hero* by Andrej Karpathy @YouTube
+*Attention is All You Need*
 
 ## 🤝 License
 This project is open-source and available under the MIT License.
